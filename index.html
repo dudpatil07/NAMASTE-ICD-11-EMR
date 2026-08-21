@@ -3,11 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>NAMASTE + ICD-11 + EMR</title>
 
@@ -20,27 +16,16 @@
 
         <div class="brand">
 
-            <div class="brand-icon">
-                +
-            </div>
+            <div class="brand-icon">+</div>
 
             <div>
                 <h1>NAMASTE + ICD-11 + EMR</h1>
-
-                <p>
-                    Clinical Terminology Mapping Prototype
-                </p>
+                <p>Clinical Terminology Mapping Interface</p>
             </div>
 
         </div>
 
-        <div class="topbar-right">
-
-            <span class="demo-badge">
-                FRONTEND DEMO
-            </span>
-
-        </div>
+        <span class="demo-badge">FRONTEND PROTOTYPE</span>
 
     </header>
 
@@ -48,61 +33,37 @@
 
         <aside class="sidebar">
 
-            <h2>Login (ABHA mock)</h2>
+            <h2>Patient Information</h2>
 
             <div class="form-group">
 
-                <label for="abhaId">
-                    ABHA ID
-                </label>
+                <label for="abhaId">ABHA ID</label>
 
                 <input
                     type="text"
                     id="abhaId"
-                    value="ABHA-TEST-001"
+                    placeholder="Enter ABHA ID"
                 >
-
-            </div>
-
-            <button
-                class="login-btn"
-                onclick="mockLogin()"
-            >
-                Login (mock)
-            </button>
-
-            <div
-                class="token-box hidden"
-                id="tokenBox"
-            >
-
-                <strong>
-                    Token
-                </strong>
-
-                <p id="tokenText">
-                    demo-token-ABHA-TEST-001
-                </p>
 
             </div>
 
             <div class="sidebar-info">
 
-                <h3>Demo Workflow</h3>
+                <h3>Workflow</h3>
 
                 <div class="workflow-step">
                     <span>1</span>
-                    Enter diagnosis
+                    Enter patient details
                 </div>
 
                 <div class="workflow-step">
                     <span>2</span>
-                    Select language
+                    Enter diagnosis
                 </div>
 
                 <div class="workflow-step">
                     <span>3</span>
-                    Map NAMASTE + ICD-11
+                    View terminology mapping
                 </div>
 
                 <div class="workflow-step">
@@ -120,10 +81,7 @@
 
                 <div>
 
-                    <h2>
-                        Enter diagnosis
-                        <span>(any language)</span>
-                    </h2>
+                    <h2>Enter Diagnosis</h2>
 
                     <p>
                         Enter a clinical diagnosis or traditional medicine term.
@@ -131,9 +89,7 @@
 
                 </div>
 
-                <div class="help-icon">
-                    ?
-                </div>
+                <div class="help-icon">?</div>
 
             </div>
 
@@ -141,95 +97,53 @@
 
                 <div class="form-group">
 
-                    <label for="diagnosis">
-                        Diagnosis
-                    </label>
+                    <label for="diagnosis">Diagnosis</label>
 
                     <textarea
                         id="diagnosis"
-                        placeholder="Example: fever, jwara, chardi..."
+                        placeholder="Enter diagnosis"
                     ></textarea>
 
                 </div>
 
                 <div class="form-group">
 
-                    <label for="doctorName">
-                        Doctor name
-                    </label>
+                    <label for="doctorName">Doctor Name</label>
 
                     <input
                         type="text"
                         id="doctorName"
-                        value="Dr. Demo"
+                        placeholder="Enter doctor name"
                     >
-
-                </div>
-
-                <div class="form-group">
-
-                    <label for="language">
-                        Language (informational)
-                    </label>
-
-                    <select id="language">
-
-                        <option value="English">
-                            English
-                        </option>
-
-                        <option value="Hindi">
-                            Hindi
-                        </option>
-
-                        <option value="Marathi">
-                            Marathi
-                        </option>
-
-                        <option value="Sanskrit">
-                            Sanskrit
-                        </option>
-
-                        <option value="Other">
-                            Other
-                        </option>
-
-                    </select>
 
                 </div>
 
                 <button
                     class="map-button"
-                    onclick="mapDiagnosis()"
+                    id="mapButton"
                 >
                     Map Diagnosis
                 </button>
 
             </section>
 
-            <div
-                id="statusMessage"
-                class="status-message hidden"
-            ></div>
+            <section class="results">
 
-            <section
-                id="results"
-                class="results hidden"
-            >
+                <div class="section-title">
 
-                <h2>
-                    Mapping Results
-                </h2>
+                    <h2>Mapping Results</h2>
+
+                    <p>
+                        NAMASTE and ICD-11 mapping results will appear here.
+                    </p>
+
+                </div>
 
                 <div class="input-result">
 
-                    <strong>
-                        Input Text:
-                    </strong>
+                    <strong>Input Diagnosis:</strong>
 
-                    <span id="inputText">
-                        —
-                    </span>
+                    <span id="inputText">—</span>
 
                 </div>
 
@@ -239,37 +153,25 @@
 
                         <div class="card-header">
 
-                            <div class="card-icon">
-                                N
-                            </div>
+                            <div class="card-icon">N</div>
 
-                            <h3>
-                                NAMASTE Mapping
-                            </h3>
+                            <h3>NAMASTE Mapping</h3>
 
                         </div>
 
                         <div class="result-row">
 
-                            <span>
-                                NAMASTE Code
-                            </span>
+                            <span>NAMASTE Code</span>
 
-                            <strong id="namasteCode">
-                                —
-                            </strong>
+                            <strong id="namasteCode">—</strong>
 
                         </div>
 
                         <div class="result-row">
 
-                            <span>
-                                NAMASTE Term
-                            </span>
+                            <span>NAMASTE Term</span>
 
-                            <strong id="namasteTerm">
-                                —
-                            </strong>
+                            <strong id="namasteTerm">—</strong>
 
                         </div>
 
@@ -279,37 +181,25 @@
 
                         <div class="card-header">
 
-                            <div class="card-icon">
-                                I
-                            </div>
+                            <div class="card-icon">I</div>
 
-                            <h3>
-                                ICD-11 Mapping
-                            </h3>
+                            <h3>ICD-11 Mapping</h3>
 
                         </div>
 
                         <div class="result-row">
 
-                            <span>
-                                ICD-11 Code
-                            </span>
+                            <span>ICD-11 Code</span>
 
-                            <strong id="icdCode">
-                                —
-                            </strong>
+                            <strong id="icdCode">—</strong>
 
                         </div>
 
                         <div class="result-row">
 
-                            <span>
-                                ICD-11 Term
-                            </span>
+                            <span>ICD-11 Term</span>
 
-                            <strong id="icdTerm">
-                                —
-                            </strong>
+                            <strong id="icdTerm">—</strong>
 
                         </div>
 
@@ -321,19 +211,17 @@
 
                     <div>
 
-                        <h3>
-                            Electronic Medical Record
-                        </h3>
+                        <h3>Electronic Medical Record</h3>
 
                         <p>
-                            Save this mapping to the patient's mock EMR.
+                            Mapping information can be saved to the patient's EMR.
                         </p>
 
                     </div>
 
                     <button
                         class="save-emr-button"
-                        onclick="saveToEMR()"
+                        id="saveButton"
                     >
                         Save to EMR
                     </button>
@@ -348,22 +236,13 @@
 
                     <div>
 
-                        <h2>
-                            Recent EMR Records
-                        </h2>
+                        <h2>Recent EMR Records</h2>
 
-                        <p>
-                            Demo records saved during this session.
-                        </p>
+                        <p>Patient records will appear here.</p>
 
                     </div>
 
-                    <span
-                        class="record-count"
-                        id="recordCount"
-                    >
-                        0 Records
-                    </span>
+                    <span class="record-count">0 Records</span>
 
                 </div>
 
@@ -383,12 +262,12 @@
 
                         </thead>
 
-                        <tbody id="emrTable">
+                        <tbody>
 
                             <tr class="empty-row">
 
                                 <td colspan="5">
-                                    No records saved yet.
+                                    No records available.
                                 </td>
 
                             </tr>
