@@ -1,182 +1,314 @@
-let currentPatient = null;
-let selectedSymptoms = [];
-let selectedICD = null;
-let emrRecords = [];
+let currentMapping = null;
 
+let savedRecords = [];
 
-/* SHOW SECTIONS */
+const mappingDatabase = {
 
-function hideAllSections() {
-    document.getElementById("dashboard").classList.add("hidden");
-    document.getElementById("assessment").classList.add("hidden");
-    document.getElementById("icd").classList.add("hidden");
-    document.getElementById("emr").classList.add("hidden");
-}
+    fever: {
+        namasteCode: "DEMO-NAM-001",
+        namasteTerm: "Jwara (Fever)",
+        icdCode: "DEMO-ICD-001",
+        icdTerm: "Fever"
+    },
 
+    jwara: {
+        namasteCode: "DEMO-NAM-001",
+        namasteTerm: "Jwara",
+        icdCode: "DEMO-ICD-001",
+        icdTerm: "Fever"
+    },
 
-function showDashboard() {
-    hideAllSections();
-    document.getElementById("dashboard").classList.remove("hidden");
-}
+    chardi: {
+        namasteCode: "DEMO-NAM-002",
+        namasteTerm: "Chardi",
+        icdCode: "DEMO-ICD-002",
+        icdTerm: "Vomiting"
+    },
 
+    vomiting: {
+        namasteCode: "DEMO-NAM-002",
+        namasteTerm: "Chardi (Vomiting)",
+        icdCode: "DEMO-ICD-002",
+        icdTerm: "Vomiting"
+    },
 
-function showAssessment() {
-    hideAllSections();
-    document.getElementById("assessment").classList.remove("hidden");
-}
+    cough: {
+        namasteCode: "DEMO-NAM-003",
+        namasteTerm: "Kasa (Cough)",
+        icdCode: "DEMO-ICD-003",
+        icdTerm: "Cough"
+    },
 
+    kasa: {
+        namasteCode: "DEMO-NAM-003",
+        namasteTerm: "Kasa",
+        icdCode: "DEMO-ICD-003",
+        icdTerm: "Cough"
+    },
 
-function showEMR() {
-    hideAllSections();
-    document.getElementById("emr").classList.remove("hidden");
-}
+    headache: {
+        namasteCode: "DEMO-NAM-004",
+        namasteTerm: "Shirashoola (Headache)",
+        icdCode: "DEMO-ICD-004",
+        icdTerm: "Headache"
+    },
 
-
-/* SELECT PATIENT */
-
-function selectPatient(id, name, age, gender) {
-
-    currentPatient = {
-        id: id,
-        name: name,
-        age: age,
-        gender: gender
-    };
-
-    selectedSymptoms = [];
-    selectedICD = null;
-
-    document.getElementById("patientName").textContent = name;
-
-    document.getElementById("patientDetails").textContent =
-        "Patient ID: " + id +
-        " | Age: " + age +
-        " | Gender: " + gender;
-
-    document.getElementById("selectedSymptoms").textContent =
-        "No symptoms selected";
-
-    showAssessment();
-}
-
-
-/* SELECT SYMPTOMS */
-
-function toggleSymptom(button, symptom) {
-
-    if (selectedSymptoms.includes(symptom)) {
-
-        selectedSymptoms = selectedSymptoms.filter(
-            item => item !== symptom
-        );
-
-        button.classList.remove("active");
-
-    } else {
-
-        selectedSymptoms.push(symptom);
-
-        button.classList.add("active");
+    fatigue: {
+        namasteCode: "DEMO-NAM-005",
+        namasteTerm: "Klama (Fatigue)",
+        icdCode: "DEMO-ICD-005",
+        icdTerm: "Fatigue"
     }
 
+};
 
-    if (selectedSymptoms.length === 0) {
+function mockLogin() {
 
-        document.getElementById("selectedSymptoms").textContent =
-            "No symptoms selected";
+    const abhaId =
+        document
+            .getElementById("abhaId")
+            .value
+            .trim();
 
-    } else {
+    if (abhaId === "") {
 
-        document.getElementById("selectedSymptoms").textContent =
-            selectedSymptoms.join(", ");
-    }
-}
-
-
-/* SHOW ICD PAGE */
-
-function showICD() {
-
-    if (selectedSymptoms.length === 0) {
-
-        alert("Please select at least one symptom.");
+        alert("Please enter an ABHA ID.");
 
         return;
     }
 
-    hideAllSections();
+    document
+        .getElementById("tokenBox")
+        .classList
+        .remove("hidden");
 
-    document.getElementById("icd").classList.remove("hidden");
+    document
+        .getElementById("tokenText")
+        .textContent =
+            "demo-token-" +
+            abhaId +
+            "-frontend-only";
 
-    document.getElementById("summaryPatient").textContent =
-        currentPatient.name;
+    showStatus(
+        "Mock ABHA login successful!",
+        "success"
+    );
 
-    document.getElementById("summarySymptoms").textContent =
-        selectedSymptoms.join(", ");
 }
 
+function mapDiagnosis() {
 
-/* SELECT ICD */
+    const diagnosisInput =
+        document
+            .getElementById("diagnosis")
+            .value
+            .trim();
 
-function selectICD(card, code, diagnosis) {
+    const normalizedInput =
+        diagnosisInput
+            .toLowerCase()
+            .trim();
 
-    document.querySelectorAll(".icd-card").forEach(item => {
-        item.classList.remove("selected");
-    });
+    if (diagnosisInput === "") {
 
-    card.classList.add("selected");
+        showStatus(
+            "Please enter a diagnosis.",
+            "error"
+        );
 
-    selectedICD = {
-        code: code,
-        diagnosis: diagnosis
-    };
+        return;
+    }
+
+    const language =
+        document
+            .getElementById("language")
+            .value;
+
+    const doctorName =
+        document
+            .getElementById("doctorName")
+            .value
+            .trim();
+
+    if (mappingDatabase[normalizedInput]) {
+
+        currentMapping =
+            mappingDatabase[normalizedInput];
+
+    } else {
+
+        currentMapping = {
+            namasteCode: "DEMO-NAM-GENERAL",
+            namasteTerm: diagnosisInput,
+            icdCode: "DEMO-ICD-GENERAL",
+            icdTerm: "Demo mapping result"
+        };
+
+    }
+
+    currentMapping.input =
+        diagnosisInput;
+
+    currentMapping.language =
+        language;
+
+    currentMapping.doctor =
+        doctorName;
+
+    displayMappingResults();
+
+    showStatus(
+        "✓ Mapping returned successfully!",
+        "success"
+    );
+
 }
 
+function displayMappingResults() {
 
-/* SAVE TO EMR */
+    document
+        .getElementById("results")
+        .classList
+        .remove("hidden");
+
+    document
+        .getElementById("inputText")
+        .textContent =
+            currentMapping.input;
+
+    document
+        .getElementById("namasteCode")
+        .textContent =
+            currentMapping.namasteCode;
+
+    document
+        .getElementById("namasteTerm")
+        .textContent =
+            currentMapping.namasteTerm;
+
+    document
+        .getElementById("icdCode")
+        .textContent =
+            currentMapping.icdCode;
+
+    document
+        .getElementById("icdTerm")
+        .textContent =
+            currentMapping.icdTerm;
+
+    document
+        .getElementById("results")
+        .scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+}
+
+function showStatus(message, type) {
+
+    const status =
+        document.getElementById(
+            "statusMessage"
+        );
+
+    status.textContent = message;
+
+    status.className =
+        "status-message " + type;
+
+    status.classList.remove("hidden");
+
+}
 
 function saveToEMR() {
 
-    if (selectedICD === null) {
+    if (currentMapping === null) {
 
-        alert("Please select an ICD-11 diagnosis.");
+        alert(
+            "Please map a diagnosis first."
+        );
 
         return;
     }
 
+    const abhaId =
+        document
+            .getElementById("abhaId")
+            .value
+            .trim();
 
-    let record = {
-        patient: currentPatient.name,
-        id: currentPatient.id,
-        symptoms: selectedSymptoms.join(", "),
-        diagnosis: selectedICD.diagnosis,
-        code: selectedICD.code
+    const record = {
+
+        abhaId:
+            abhaId ||
+            "ABHA-TEST-001",
+
+        diagnosis:
+            currentMapping.input,
+
+        namaste:
+            currentMapping.namasteCode,
+
+        icd:
+            currentMapping.icdCode,
+
+        doctor:
+            currentMapping.doctor ||
+            "Dr. Demo"
+
     };
 
+    savedRecords.push(record);
 
-    emrRecords.push(record);
+    updateEMRTable();
 
+    showStatus(
+        "✓ Record saved to mock EMR successfully!",
+        "success"
+    );
 
-    let row = document.createElement("tr");
+    document
+        .getElementById("emrTable")
+        .scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
 
+}
 
-    row.innerHTML = `
-        <td>${record.patient}</td>
-        <td>${record.id}</td>
-        <td>${record.symptoms}</td>
-        <td>${record.diagnosis}</td>
-        <td>${record.code}</td>
-    `;
+function updateEMRTable() {
 
+    const table =
+        document.getElementById(
+            "emrTable"
+        );
 
-    document.getElementById("emrTable").appendChild(row);
+    table.innerHTML = "";
 
+    savedRecords.forEach(record => {
 
-    document.getElementById("recordCount").textContent =
-        emrRecords.length;
+        const row =
+            document.createElement("tr");
 
+        row.innerHTML = `
+            <td>${record.abhaId}</td>
+            <td>${record.diagnosis}</td>
+            <td>${record.namaste}</td>
+            <td>${record.icd}</td>
+            <td>${record.doctor}</td>
+        `;
 
-    alert("Patient record successfully added to EMR!");
+        table.appendChild(row);
 
-    showEMR();
+    });
+
+    document
+        .getElementById("recordCount")
+        .textContent =
+            savedRecords.length +
+            (savedRecords.length === 1
+                ? " Record"
+                : " Records");
+
 }

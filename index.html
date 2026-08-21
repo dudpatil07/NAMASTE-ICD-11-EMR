@@ -1,280 +1,412 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
     <title>NAMASTE + ICD-11 + EMR</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navbar -->
-    <nav>
-        <h2>NAMASTE + ICD-11 + EMR</h2>
+    <header class="topbar">
 
-        <div class="nav-buttons">
-            <button onclick="showDashboard()">Dashboard</button>
-            <button onclick="showEMR()">EMR Records</button>
+        <div class="brand">
+
+            <div class="brand-icon">
+                +
+            </div>
+
+            <div>
+                <h1>NAMASTE + ICD-11 + EMR</h1>
+
+                <p>
+                    Clinical Terminology Mapping Prototype
+                </p>
+            </div>
+
         </div>
-    </nav>
 
+        <div class="topbar-right">
 
-    <!-- Main Container -->
-    <main>
+            <span class="demo-badge">
+                FRONTEND DEMO
+            </span>
 
-        <!-- Dashboard -->
-        <section id="dashboard">
+        </div>
 
-            <div class="hero">
-                <h1>Healthcare Integration Prototype</h1>
-                <p>
-                    NAMASTE Assessment → ICD-11 Mapping → Electronic Medical Record
-                </p>
-            </div>
+    </header>
 
+    <div class="app-container">
 
-            <div class="stats">
+        <aside class="sidebar">
 
-                <div class="stat-card">
-                    <h3>Total Patients</h3>
-                    <p>3</p>
-                </div>
+            <h2>Login (ABHA mock)</h2>
 
-                <div class="stat-card">
-                    <h3>EMR Records</h3>
-                    <p id="recordCount">0</p>
-                </div>
+            <div class="form-group">
 
-                <div class="stat-card">
-                    <h3>ICD-11 Status</h3>
-                    <p>Active</p>
-                </div>
+                <label for="abhaId">
+                    ABHA ID
+                </label>
+
+                <input
+                    type="text"
+                    id="abhaId"
+                    value="ABHA-TEST-001"
+                >
 
             </div>
 
-
-            <h2>Select Patient</h2>
-
-            <div class="patient-grid">
-
-                <div class="patient-card">
-                    <div class="avatar">R</div>
-                    <h3>Rahul Sharma</h3>
-                    <p>ID: P001</p>
-                    <p>Age: 45</p>
-                    <p>Gender: Male</p>
-
-                    <button onclick="selectPatient('P001', 'Rahul Sharma', '45', 'Male')">
-                        Open Record
-                    </button>
-                </div>
-
-
-                <div class="patient-card">
-                    <div class="avatar">A</div>
-                    <h3>Anita Patil</h3>
-                    <p>ID: P002</p>
-                    <p>Age: 32</p>
-                    <p>Gender: Female</p>
-
-                    <button onclick="selectPatient('P002', 'Anita Patil', '32', 'Female')">
-                        Open Record
-                    </button>
-                </div>
-
-
-                <div class="patient-card">
-                    <div class="avatar">A</div>
-                    <h3>Amit Kumar</h3>
-                    <p>ID: P003</p>
-                    <p>Age: 58</p>
-                    <p>Gender: Male</p>
-
-                    <button onclick="selectPatient('P003', 'Amit Kumar', '58', 'Male')">
-                        Open Record
-                    </button>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- NAMASTE Assessment -->
-        <section id="assessment" class="hidden">
-
-            <button class="back-btn" onclick="showDashboard()">
-                ← Back
+            <button
+                class="login-btn"
+                onclick="mockLogin()"
+            >
+                Login (mock)
             </button>
 
-            <div class="page-card">
+            <div
+                class="token-box hidden"
+                id="tokenBox"
+            >
 
-                <h1 id="patientName"></h1>
+                <strong>
+                    Token
+                </strong>
 
-                <p id="patientDetails"></p>
-
-                <hr>
-
-                <h2>NAMASTE Clinical Assessment</h2>
-
-                <p>Select observed symptoms:</p>
-
-                <div class="symptoms">
-
-                    <button onclick="toggleSymptom(this, 'Fever')">
-                        Fever
-                    </button>
-
-                    <button onclick="toggleSymptom(this, 'Cough')">
-                        Cough
-                    </button>
-
-                    <button onclick="toggleSymptom(this, 'Headache')">
-                        Headache
-                    </button>
-
-                    <button onclick="toggleSymptom(this, 'Fatigue')">
-                        Fatigue
-                    </button>
-
-                    <button onclick="toggleSymptom(this, 'Sore Throat')">
-                        Sore Throat
-                    </button>
-
-                </div>
-
-                <div class="selected-symptoms">
-
-                    <strong>Selected Symptoms:</strong>
-
-                    <p id="selectedSymptoms">
-                        No symptoms selected
-                    </p>
-
-                </div>
-
-                <button class="main-btn" onclick="showICD()">
-                    Get ICD-11 Suggestions →
-                </button>
-
-            </div>
-
-        </section>
-
-
-        <!-- ICD-11 Mapping -->
-        <section id="icd" class="hidden">
-
-            <button class="back-btn" onclick="showAssessment()">
-                ← Back to Assessment
-            </button>
-
-            <div class="page-card">
-
-                <h1>ICD-11 Diagnosis Mapping</h1>
-
-                <p>
-                    Suggested diagnoses based on the NAMASTE assessment.
+                <p id="tokenText">
+                    demo-token-ABHA-TEST-001
                 </p>
 
-                <div class="summary">
+            </div>
 
-                    <h3>Assessment Summary</h3>
+            <div class="sidebar-info">
+
+                <h3>Demo Workflow</h3>
+
+                <div class="workflow-step">
+                    <span>1</span>
+                    Enter diagnosis
+                </div>
+
+                <div class="workflow-step">
+                    <span>2</span>
+                    Select language
+                </div>
+
+                <div class="workflow-step">
+                    <span>3</span>
+                    Map NAMASTE + ICD-11
+                </div>
+
+                <div class="workflow-step">
+                    <span>4</span>
+                    Save to EMR
+                </div>
+
+            </div>
+
+        </aside>
+
+        <main class="content">
+
+            <div class="page-title">
+
+                <div>
+
+                    <h2>
+                        Enter diagnosis
+                        <span>(any language)</span>
+                    </h2>
 
                     <p>
-                        <strong>Patient:</strong>
-                        <span id="summaryPatient"></span>
-                    </p>
-
-                    <p>
-                        <strong>Symptoms:</strong>
-                        <span id="summarySymptoms"></span>
+                        Enter a clinical diagnosis or traditional medicine term.
                     </p>
 
                 </div>
 
+                <div class="help-icon">
+                    ?
+                </div>
 
-                <div class="icd-card"
-                     onclick="selectICD(this, 'CA00', 'Acute upper respiratory infection')">
+            </div>
 
-                    <h3>Acute Upper Respiratory Infection</h3>
+            <section class="form-card">
 
-                    <p>
-                        ICD-11 Code: <strong>CA00</strong>
-                    </p>
+                <div class="form-group">
+
+                    <label for="diagnosis">
+                        Diagnosis
+                    </label>
+
+                    <textarea
+                        id="diagnosis"
+                        placeholder="Example: fever, jwara, chardi..."
+                    ></textarea>
 
                 </div>
 
+                <div class="form-group">
 
-                <div class="icd-card"
-                     onclick="selectICD(this, '1E32', 'Influenza')">
+                    <label for="doctorName">
+                        Doctor name
+                    </label>
 
-                    <h3>Influenza</h3>
-
-                    <p>
-                        ICD-11 Code: <strong>1E32</strong>
-                    </p>
-
-                </div>
-
-
-                <div class="icd-card"
-                     onclick="selectICD(this, 'CA23', 'Pneumonia')">
-
-                    <h3>Pneumonia</h3>
-
-                    <p>
-                        ICD-11 Code: <strong>CA23</strong>
-                    </p>
+                    <input
+                        type="text"
+                        id="doctorName"
+                        value="Dr. Demo"
+                    >
 
                 </div>
 
+                <div class="form-group">
 
-                <button class="main-btn" onclick="saveToEMR()">
-                    Add Selected Diagnosis to EMR
+                    <label for="language">
+                        Language (informational)
+                    </label>
+
+                    <select id="language">
+
+                        <option value="English">
+                            English
+                        </option>
+
+                        <option value="Hindi">
+                            Hindi
+                        </option>
+
+                        <option value="Marathi">
+                            Marathi
+                        </option>
+
+                        <option value="Sanskrit">
+                            Sanskrit
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <button
+                    class="map-button"
+                    onclick="mapDiagnosis()"
+                >
+                    Map Diagnosis
                 </button>
 
-            </div>
+            </section>
 
-        </section>
+            <div
+                id="statusMessage"
+                class="status-message hidden"
+            ></div>
 
+            <section
+                id="results"
+                class="results hidden"
+            >
 
-        <!-- EMR Records -->
-        <section id="emr" class="hidden">
+                <h2>
+                    Mapping Results
+                </h2>
 
-            <div class="page-card">
+                <div class="input-result">
 
-                <h1>Electronic Medical Records</h1>
+                    <strong>
+                        Input Text:
+                    </strong>
 
-                <p>Records saved through NAMASTE and ICD-11 mapping.</p>
+                    <span id="inputText">
+                        —
+                    </span>
 
-                <table>
+                </div>
 
-                    <thead>
-                        <tr>
-                            <th>Patient</th>
-                            <th>ID</th>
-                            <th>Symptoms</th>
-                            <th>Diagnosis</th>
-                            <th>ICD-11 Code</th>
-                        </tr>
-                    </thead>
+                <div class="mapping-grid">
 
-                    <tbody id="emrTable">
+                    <div class="mapping-card namaste-card">
 
-                    </tbody>
+                        <div class="card-header">
 
-                </table>
+                            <div class="card-icon">
+                                N
+                            </div>
 
-            </div>
+                            <h3>
+                                NAMASTE Mapping
+                            </h3>
 
-        </section>
+                        </div>
 
-    </main>
+                        <div class="result-row">
 
+                            <span>
+                                NAMASTE Code
+                            </span>
+
+                            <strong id="namasteCode">
+                                —
+                            </strong>
+
+                        </div>
+
+                        <div class="result-row">
+
+                            <span>
+                                NAMASTE Term
+                            </span>
+
+                            <strong id="namasteTerm">
+                                —
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <div class="mapping-card icd-card">
+
+                        <div class="card-header">
+
+                            <div class="card-icon">
+                                I
+                            </div>
+
+                            <h3>
+                                ICD-11 Mapping
+                            </h3>
+
+                        </div>
+
+                        <div class="result-row">
+
+                            <span>
+                                ICD-11 Code
+                            </span>
+
+                            <strong id="icdCode">
+                                —
+                            </strong>
+
+                        </div>
+
+                        <div class="result-row">
+
+                            <span>
+                                ICD-11 Term
+                            </span>
+
+                            <strong id="icdTerm">
+                                —
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="emr-section">
+
+                    <div>
+
+                        <h3>
+                            Electronic Medical Record
+                        </h3>
+
+                        <p>
+                            Save this mapping to the patient's mock EMR.
+                        </p>
+
+                    </div>
+
+                    <button
+                        class="save-emr-button"
+                        onclick="saveToEMR()"
+                    >
+                        Save to EMR
+                    </button>
+
+                </div>
+
+            </section>
+
+            <section class="emr-records">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>
+                            Recent EMR Records
+                        </h2>
+
+                        <p>
+                            Demo records saved during this session.
+                        </p>
+
+                    </div>
+
+                    <span
+                        class="record-count"
+                        id="recordCount"
+                    >
+                        0 Records
+                    </span>
+
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>ABHA ID</th>
+                                <th>Diagnosis</th>
+                                <th>NAMASTE</th>
+                                <th>ICD-11</th>
+                                <th>Doctor</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="emrTable">
+
+                            <tr class="empty-row">
+
+                                <td colspan="5">
+                                    No records saved yet.
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
