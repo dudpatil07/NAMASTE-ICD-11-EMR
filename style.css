@@ -457,3 +457,11 @@ td {
         gap: 18px;
     }
 }
+
+.info-tag {
+    cursor: help;
+    color: var(--primary);
+    font-size: 14px;
+    margin-left: 6px;
+    vertical-align: middle;
+}
