@@ -465,3 +465,38 @@ td {
     margin-left: 6px;
     vertical-align: middle;
 }
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logout-button {
+    padding: 7px 14px;
+    background: var(--white);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.logout-button:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+    color: var(--primary-dark);
+}
+
+@media (max-width: 700px) {
+    .topbar-right {
+        gap: 10px;
+    }
+    
+    .demo-badge {
+        display: none;
+    }
+}
