@@ -1,0 +1,236 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #1f2937;
+}
+
+/* NAVBAR */
+
+nav {
+    background: #1e3a5f;
+    color: white;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+.nav-buttons button {
+    background: transparent;
+    border: none;
+    color: white;
+    margin-left: 15px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* MAIN */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* HERO */
+
+.hero {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    margin-top: 0;
+}
+
+/* STATS */
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.stat-card h3 {
+    color: #666;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* PATIENTS */
+
+.patient-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.patient-card {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    background: #2563eb;
+    color: white;
+    border-radius: 50%;
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 25px;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* BUTTON */
+
+.patient-card button,
+.main-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.patient-card button:hover,
+.main-btn:hover {
+    background: #1d4ed8;
+}
+
+/* PAGE CARD */
+
+.page-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.back-btn {
+    border: none;
+    background: transparent;
+    color: #2563eb;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+/* HIDDEN */
+
+.hidden {
+    display: none;
+}
+
+/* SYMPTOMS */
+
+.symptoms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.symptoms button {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+.symptoms button.active {
+    background: #2563eb;
+    color: white;
+}
+
+.selected-symptoms,
+.summary {
+    background: #eef4ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* ICD */
+
+.icd-card {
+    border: 2px solid #e5e7eb;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+.icd-card:hover {
+    border-color: #2563eb;
+}
+
+.icd-card.selected {
+    border-color: #2563eb;
+    background: #eff6ff;
+}
+
+/* TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #f1f5f9;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .stats,
+    .patient-grid {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAMASTE + ICD-11 + EMR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>NAMASTE + ICD-11 + EMR</h2>
+
+        <div class="nav-buttons">
+            <button onclick="showDashboard()">Dashboard</button>
+            <button onclick="showEMR()">EMR Records</button>
+        </div>
+    </nav>
+
+
+    <!-- Main Container -->
+    <main>
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <div class="hero">
+                <h1>Healthcare Integration Prototype</h1>
+                <p>
+                    NAMASTE Assessment → ICD-11 Mapping → Electronic Medical Record
+                </p>
+            </div>
+
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Patients</h3>
+                    <p>3</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>EMR Records</h3>
+                    <p id="recordCount">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>ICD-11 Status</h3>
+                    <p>Active</p>
+                </div>
+
+            </div>
+
+
+            <h2>Select Patient</h2>
+
+            <div class="patient-grid">
+
+                <div class="patient-card">
+                    <div class="avatar">R</div>
+                    <h3>Rahul Sharma</h3>
+                    <p>ID: P001</p>
+                    <p>Age: 45</p>
+                    <p>Gender: Male</p>
+
+                    <button onclick="selectPatient('P001', 'Rahul Sharma', '45', 'Male')">
+                        Open Record
+                    </button>
+                </div>
+
+
+                <div class="patient-card">
+                    <div class="avatar">A</div>
+                    <h3>Anita Patil</h3>
+                    <p>ID: P002</p>
+                    <p>Age: 32</p>
+                    <p>Gender: Female</p>
+
+                    <button onclick="selectPatient('P002', 'Anita Patil', '32', 'Female')">
+                        Open Record
+                    </button>
+                </div>
+
+
+                <div class="patient-card">
+                    <div class="avatar">A</div>
+                    <h3>Amit Kumar</h3>
+                    <p>ID: P003</p>
+                    <p>Age: 58</p>
+                    <p>Gender: Male</p>
+
+                    <button onclick="selectPatient('P003', 'Amit Kumar', '58', 'Male')">
+                        Open Record
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NAMASTE Assessment -->
+        <section id="assessment" class="hidden">
+
+            <button class="back-btn" onclick="showDashboard()">
+                ← Back
+            </button>
+
+            <div class="page-card">
+
+                <h1 id="patientName"></h1>
+
+                <p id="patientDetails"></p>
+
+                <hr>
+
+                <h2>NAMASTE Clinical Assessment</h2>
+
+                <p>Select observed symptoms:</p>
+
+                <div class="symptoms">
+
+                    <button onclick="toggleSymptom(this, 'Fever')">
+                        Fever
+                    </button>
+
+                    <button onclick="toggleSymptom(this, 'Cough')">
+                        Cough
+                    </button>
+
+                    <button onclick="toggleSymptom(this, 'Headache')">
+                        Headache
+                    </button>
+
+                    <button onclick="toggleSymptom(this, 'Fatigue')">
+                        Fatigue
+                    </button>
+
+                    <button onclick="toggleSymptom(this, 'Sore Throat')">
+                        Sore Throat
+                    </button>
+
+                </div>
+
+                <div class="selected-symptoms">
+
+                    <strong>Selected Symptoms:</strong>
+
+                    <p id="selectedSymptoms">
+                        No symptoms selected
+                    </p>
+
+                </div>
+
+                <button class="main-btn" onclick="showICD()">
+                    Get ICD-11 Suggestions →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ICD-11 Mapping -->
+        <section id="icd" class="hidden">
+
+            <button class="back-btn" onclick="showAssessment()">
+                ← Back to Assessment
+            </button>
+
+            <div class="page-card">
+
+                <h1>ICD-11 Diagnosis Mapping</h1>
+
+                <p>
+                    Suggested diagnoses based on the NAMASTE assessment.
+                </p>
+
+                <div class="summary">
+
+                    <h3>Assessment Summary</h3>
+
+                    <p>
+                        <strong>Patient:</strong>
+                        <span id="summaryPatient"></span>
+                    </p>
+
+                    <p>
+                        <strong>Symptoms:</strong>
+                        <span id="summarySymptoms"></span>
+                    </p>
+
+                </div>
+
+
+                <div class="icd-card"
+                     onclick="selectICD(this, 'CA00', 'Acute upper respiratory infection')">
+
+                    <h3>Acute Upper Respiratory Infection</h3>
+
+                    <p>
+                        ICD-11 Code: <strong>CA00</strong>
+                    </p>
+
+                </div>
+
+
+                <div class="icd-card"
+                     onclick="selectICD(this, '1E32', 'Influenza')">
+
+                    <h3>Influenza</h3>
+
+                    <p>
+                        ICD-11 Code: <strong>1E32</strong>
+                    </p>
+
+                </div>
+
+
+                <div class="icd-card"
+                     onclick="selectICD(this, 'CA23', 'Pneumonia')">
+
+                    <h3>Pneumonia</h3>
+
+                    <p>
+                        ICD-11 Code: <strong>CA23</strong>
+                    </p>
+
+                </div>
+
+
+                <button class="main-btn" onclick="saveToEMR()">
+                    Add Selected Diagnosis to EMR
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- EMR Records -->
+        <section id="emr" class="hidden">
+
+            <div class="page-card">
+
+                <h1>Electronic Medical Records</h1>
+
+                <p>Records saved through NAMASTE and ICD-11 mapping.</p>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Patient</th>
+                            <th>ID</th>
+                            <th>Symptoms</th>
+                            <th>Diagnosis</th>
+                            <th>ICD-11 Code</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="emrTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
