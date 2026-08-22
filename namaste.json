@@ -1,0 +1,410 @@
+[
+  {
+    "namaste_code": "AYU-006",
+    "namaste_term": "Shwasa",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X06",
+    "icd11_biomedical_code": "MD12",
+    "english_term": "Asthma / Dyspnoea"
+  },
+  {
+  "namaste_code": "AYU-001",
+  "namaste_term": "Jwara",
+  "system": "Ayurveda",
+  "icd11_tm2_code": "TM2-X01",
+  "icd11_biomedical_code": "MG26",
+  "english_term": "Fever / Pyrexia"
+},
+  {
+    "namaste_code": "AYU-007",
+    "namaste_term": "Pratishyaya",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X07",
+    "icd11_biomedical_code": "CA01.0",
+    "english_term": "Rhinitis / Common Cold"
+  },
+  {
+    "namaste_code": "AYU-008",
+    "namaste_term": "Vatashonita (Vatarakta)",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X08",
+    "icd11_biomedical_code": "FA25",
+    "english_term": "Gout"
+  },
+  {
+    "namaste_code": "AYU-009",
+    "namaste_term": "Amavata",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X09",
+    "icd11_biomedical_code": "FA20",
+    "english_term": "Rheumatoid Arthritis"
+  },
+  {
+    "namaste_code": "AYU-010",
+    "namaste_term": "Sandhivata",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X10",
+    "icd11_biomedical_code": "FA00",
+    "english_term": "Osteoarthritis"
+  },
+  {
+    "namaste_code": "AYU-011",
+    "namaste_term": "Sthoulya",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X11",
+    "icd11_biomedical_code": "5B81",
+    "english_term": "Obesity"
+  },
+  {
+    "namaste_code": "AYU-012",
+    "namaste_term": "Pandu",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X12",
+    "icd11_biomedical_code": "3A00",
+    "english_term": "Anaemia"
+  },
+  {
+    "namaste_code": "AYU-013",
+    "namaste_term": "Kamala",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X13",
+    "icd11_biomedical_code": "DB92",
+    "english_term": "Jaundice"
+  },
+  {
+    "namaste_code": "AYU-014",
+    "namaste_term": "Unmada",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X14",
+    "icd11_biomedical_code": "6A20",
+    "english_term": "Schizophrenia / Psychosis"
+  },
+  {
+    "namaste_code": "AYU-015",
+    "namaste_term": "Apasmara",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X15",
+    "icd11_biomedical_code": "8A60",
+    "english_term": "Epilepsy"
+  },
+  {
+    "namaste_code": "AYU-016",
+    "namaste_term": "Shiroroga / Shirashoola",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X16",
+    "icd11_biomedical_code": "8A80",
+    "english_term": "Headache / Migraine"
+  },
+  {
+    "namaste_code": "AYU-017",
+    "namaste_term": "Arshas",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X17",
+    "icd11_biomedical_code": "DB60",
+    "english_term": "Haemorrhoids (Piles)"
+  },
+  {
+    "namaste_code": "AYU-018",
+    "namaste_term": "Bhagandara",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X18",
+    "icd11_biomedical_code": "DB62.1",
+    "english_term": "Fistula-in-ano"
+  },
+  {
+    "namaste_code": "AYU-019",
+    "namaste_term": "Parikartika",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X19",
+    "icd11_biomedical_code": "DB62.0",
+    "english_term": "Anal Fissure"
+  },
+  {
+    "namaste_code": "AYU-020",
+    "namaste_term": "Ashmari",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X20",
+    "icd11_biomedical_code": "GB70",
+    "english_term": "Urolithiasis (Kidney Stones)"
+  },
+  {
+    "namaste_code": "AYU-021",
+    "namaste_term": "Mutrakrichhra",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X21",
+    "icd11_biomedical_code": "MF95",
+    "english_term": "Dysuria"
+  },
+  {
+    "namaste_code": "AYU-022",
+    "namaste_term": "Kushta",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X22",
+    "icd11_biomedical_code": "EA80",
+    "english_term": "Skin Disorders / Psoriasis"
+  },
+  {
+    "namaste_code": "AYU-023",
+    "namaste_term": "Sheetapitta",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X23",
+    "icd11_biomedical_code": "EB00",
+    "english_term": "Urticaria (Hives)"
+  },
+  {
+    "namaste_code": "AYU-024",
+    "namaste_term": "Visarpa",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X24",
+    "icd11_biomedical_code": "1E80",
+    "english_term": "Erysipelas / Cellulitis"
+  },
+  {
+    "namaste_code": "AYU-025",
+    "namaste_term": "Kilasa",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X25",
+    "icd11_biomedical_code": "ED63",
+    "english_term": "Vitiligo"
+  },
+  {
+    "namaste_code": "AYU-026",
+    "namaste_term": "Mukhadushika",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X26",
+    "icd11_biomedical_code": "ED80",
+    "english_term": "Acne Vulgaris"
+  },
+  {
+    "namaste_code": "AYU-027",
+    "namaste_term": "Hridroga",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X27",
+    "icd11_biomedical_code": "BA80",
+    "english_term": "Heart Disease / Ischaemic Heart Disease"
+  },
+  {
+    "namaste_code": "AYU-028",
+    "namaste_term": "Raktapitta",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X28",
+    "icd11_biomedical_code": "MD22",
+    "english_term": "Bleeding Disorders / Haemoptysis"
+  },
+  {
+    "namaste_code": "AYU-029",
+    "namaste_term": "Udara Roga",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X29",
+    "icd11_biomedical_code": "DB98",
+    "english_term": "Ascites / Abdominal Enlargement"
+  },
+  {
+    "namaste_code": "AYU-030",
+    "namaste_term": "Gulma",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X30",
+    "icd11_biomedical_code": "ME05",
+    "english_term": "Abdominal Mass / Tumour"
+  },
+  {
+    "namaste_code": "AYU-031",
+    "namaste_term": "Grahani",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X31",
+    "icd11_biomedical_code": "DD81",
+    "english_term": "Irritable Bowel Syndrome (IBS)"
+  },
+  {
+    "namaste_code": "AYU-032",
+    "namaste_term": "Agnimandya",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X32",
+    "icd11_biomedical_code": "MD93",
+    "english_term": "Dyspepsia / Loss of Appetite"
+  },
+  {
+    "namaste_code": "AYU-033",
+    "namaste_term": "Chhardi",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X33",
+    "icd11_biomedical_code": "MD90",
+    "english_term": "Vomiting"
+  },
+  {
+    "namaste_code": "AYU-034",
+    "namaste_term": "Trishna",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X34",
+    "icd11_biomedical_code": "MG28",
+    "english_term": "Polydipsia (Excessive Thirst)"
+  },
+  {
+    "namaste_code": "AYU-035",
+    "namaste_term": "Anaha",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X35",
+    "icd11_biomedical_code": "MD92",
+    "english_term": "Abdominal Distension / Flatulence"
+  },
+  {
+    "namaste_code": "AYU-036",
+    "namaste_term": "Vibandha",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X36",
+    "icd11_biomedical_code": "ME05.0",
+    "english_term": "Constipation"
+  },
+  {
+    "namaste_code": "AYU-037",
+    "namaste_term": "Pakshaghata",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X37",
+    "icd11_biomedical_code": "8B20",
+    "english_term": "Hemiplegia / Stroke"
+  },
+  {
+    "namaste_code": "AYU-038",
+    "namaste_term": "Gridhrasi",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X38",
+    "icd11_biomedical_code": "8C01.0",
+    "english_term": "Sciatica"
+  },
+  {
+    "namaste_code": "AYU-039",
+    "namaste_term": "Manyastambha",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X39",
+    "icd11_biomedical_code": "FA80.0",
+    "english_term": "Cervical Spondylosis / Stiff Neck"
+  },
+  {
+    "namaste_code": "AYU-040",
+    "namaste_term": "Katishoola",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X40",
+    "icd11_biomedical_code": "ME84.2",
+    "english_term": "Low Back Pain (Lumbago)"
+  },
+  {
+    "namaste_code": "AYU-041",
+    "namaste_term": "Hanustambha",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X41",
+    "icd11_biomedical_code": "DA01",
+    "english_term": "Lockjaw / TMJ Disorders"
+  },
+  {
+    "namaste_code": "AYU-042",
+    "namaste_term": "Avabahuka",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X42",
+    "icd11_biomedical_code": "FA22.0",
+    "english_term": "Frozen Shoulder"
+  },
+  {
+    "namaste_code": "AYU-043",
+    "namaste_term": "Kampavata",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X43",
+    "icd11_biomedical_code": "8A00",
+    "english_term": "Parkinson's Disease"
+  },
+  {
+    "namaste_code": "AYU-044",
+    "namaste_term": "Pradara (Raktapradara)",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X44",
+    "icd11_biomedical_code": "GA20",
+    "english_term": "Menorrhagia / Dysfunctional Uterine Bleeding"
+  },
+  {
+    "namaste_code": "AYU-045",
+    "namaste_term": "Shwetapradara",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X45",
+    "icd11_biomedical_code": "GA04",
+    "english_term": "Leucorrhoea"
+  },
+  {
+    "namaste_code": "AYU-046",
+    "namaste_term": "Kashtartava",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X46",
+    "icd11_biomedical_code": "GA34.0",
+    "english_term": "Dysmenorrhoea"
+  },
+  {
+    "namaste_code": "AYU-047",
+    "namaste_term": "Rajonivritti",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X47",
+    "icd11_biomedical_code": "GA30",
+    "english_term": "Menopause Symptoms"
+  },
+  {
+    "namaste_code": "AYU-048",
+    "namaste_term": "Vandhyatva",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X48",
+    "icd11_biomedical_code": "GA31",
+    "english_term": "Infertility"
+  },
+  {
+    "namaste_code": "AYU-049",
+    "namaste_term": "Klaibya",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X49",
+    "icd11_biomedical_code": "HA01",
+    "english_term": "Erectile Dysfunction"
+  },
+  {
+    "namaste_code": "AYU-050",
+    "namaste_term": "Shotha",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X50",
+    "icd11_biomedical_code": "MG29",
+    "english_term": "Oedema / Swelling"
+  },
+  {
+    "namaste_code": "AYU-051",
+    "namaste_term": "Galaganda",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X51",
+    "icd11_biomedical_code": "5A00",
+    "english_term": "Goitre / Hypothyroidism"
+  },
+  {
+    "namaste_code": "AYU-052",
+    "namaste_term": "Shlipada",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X52",
+    "icd11_biomedical_code": "1F66",
+    "english_term": "Lymphatic Filariasis"
+  },
+  {
+    "namaste_code": "AYU-053",
+    "namaste_term": "Timira",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X53",
+    "icd11_biomedical_code": "9D00",
+    "english_term": "Cataract / Visual Impairment"
+  },
+  {
+    "namaste_code": "AYU-054",
+    "namaste_term": "Karnanada",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X54",
+    "icd11_biomedical_code": "AB51",
+    "english_term": "Tinnitus"
+  },
+  {
+    "namaste_code": "AYU-055",
+    "namaste_term": "Nidranasha",
+    "system": "Ayurveda",
+    "icd11_tm2_code": "TM2-X55",
+    "icd11_biomedical_code": "7A00",
+    "english_term": "Insomnia"
+  }
+]
