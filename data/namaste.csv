@@ -1,0 +1,31 @@
+code,term,english_term,description,ayush_system,category,icd11_code,icd11_term,mapping_type
+NAM001,Jvara,Fever,Abnormally elevated body temperature,Ayurveda,Symptom,Prototype,Fever,related
+NAM002,Kasa,Cough,Forceful expulsion of air from the lungs,Ayurveda,Symptom,Prototype,Cough,related
+NAM003,Atisara,Diarrhoea,Frequent passage of loose or watery stools,Ayurveda,Gastrointestinal,Prototype,Diarrhoea,related
+NAM004,Shwasa,Dyspnea,Difficulty in breathing,Ayurveda,Respiratory,Prototype,Dyspnea,related
+NAM005,Chardi,Vomiting,Forceful expulsion of stomach contents,Ayurveda,Gastrointestinal,Prototype,Vomiting,related
+NAM006,Aruchi,Loss of appetite,Reduced desire to eat,Ayurveda,Gastrointestinal,Prototype,Loss of appetite,related
+NAM007,Shula,Pain,Localized or generalized bodily pain,Ayurveda,Symptom,Prototype,Pain,related
+NAM008,Prameha,Diabetes,A metabolic condition involving elevated blood glucose,Ayurveda,Metabolic,Prototype,Diabetes,related
+NAM009,Kaphaja Kasa,Cough with phlegm,Cough associated with mucus or phlegm,Ayurveda,Respiratory,Prototype,Cough with phlegm,related
+NAM010,Shotha,Inflammation,Inflammatory swelling or enlargement of a body part,Ayurveda,General,Prototype,Inflammation,related
+NAM011,Pratishyaya,Common Cold,Viral infection affecting the nose and throat,Ayurveda,Respiratory,Prototype,Common Cold,related
+NAM012,Vishama Jvara,Influenza,Contagious viral respiratory illness associated with fever and body aches,Ayurveda,Infectious,Prototype,Influenza,related
+NAM013,Kasa Jvara,COVID-19,Respiratory viral infection that may cause fever and cough,Ayurveda,Infectious,Prototype,COVID-19,related
+NAM014,Laghu Visphota,Chickenpox,Contagious viral infection causing an itchy blister-like rash,Ayurveda,Infectious,Prototype,Chickenpox,related
+NAM015,Rajayakshma,Tuberculosis,Serious infectious disease primarily affecting the lungs,Ayurveda,Infectious,Prototype,Tuberculosis,related
+NAM016,Grahani,Gastroenteritis,Inflammation or infection of the gastrointestinal tract causing digestive symptoms,Ayurveda,Gastrointestinal,Prototype,Gastroenteritis,related
+NAM017,Mutrakrichra,Urinary Tract Infection,Infection affecting part of the urinary system,Ayurveda,Urinary,Prototype,Urinary Tract Infection,related
+NAM018,Vishama Jvara,Malaria,Mosquito-borne infectious disease commonly causing fever and chills,Ayurveda,Infectious,Prototype,Malaria,related
+NAM019,Kanthashotha,Strep Throat,Bacterial throat infection causing painful swallowing and inflammation,Ayurveda,Respiratory,Prototype,Strep Throat,related
+NAM020,Raktagata Vata,Hypertension,Persistently elevated blood pressure in the arteries,Ayurveda,Cardiovascular,Prototype,Hypertension,related
+NAM021,Prameha,Type 2 Diabetes Mellitus,Chronic metabolic disease affecting blood glucose regulation,Ayurveda,Metabolic,Prototype,Type 2 Diabetes Mellitus,related
+NAM022,Tamaka Shwasa,Asthma,Chronic airway condition causing episodes of breathing difficulty,Ayurveda,Respiratory,Prototype,Asthma,related
+NAM023,Hridroga,Ischemic Heart Disease,Heart disease involving reduced blood supply to the heart muscle,Ayurveda,Cardiovascular,Prototype,Ischemic Heart Disease,related
+NAM024,Pakshaghata,Stroke,Neurological condition caused by interrupted blood flow to the brain,Ayurveda,Neurological,Prototype,Stroke,related
+NAM025,Sandhivata,Osteoarthritis,Degenerative joint condition causing pain and stiffness,Ayurveda,Musculoskeletal,Prototype,Osteoarthritis,related
+NAM026,Asthi Kshaya,Osteoporosis,Bone disease characterized by reduced bone strength and increased fracture risk,Ayurveda,Musculoskeletal,Prototype,Osteoporosis,related
+NAM027,Vrikka Vikara,Chronic Kidney Disease,Progressive loss of kidney function over time,Ayurveda,Renal,Prototype,Chronic Kidney Disease,related
+NAM028,Smritibhramsha,Alzheimer Disease,Progressive neurological disorder affecting memory and cognition,Ayurveda,Neurological,Prototype,Alzheimer Disease,related
+NAM029,Vishada,Depressive Disorder,Mental health condition involving persistent low mood and loss of interest,Ayurveda,Mental Health,Prototype,Depressive Disorder,related
+NAM030,Ardhavabhedaka,Migraine,Recurring headache disorder often involving severe throbbing pain,Ayurveda,Neurological,Prototype,Migraine,related
