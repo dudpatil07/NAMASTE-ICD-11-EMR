@@ -47,6 +47,20 @@
         .login-btn:hover {
             background: var(--primary-dark);
         }
+        .auth-link {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+        .auth-link a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .auth-link a:hover {
+            text-decoration: underline;
+        }
     </style>
 </head>
 <body>
@@ -75,6 +89,9 @@
 
                 <button type="submit" class="login-btn">Log In</button>
             </form>
+            <div class="auth-link">
+                Don't have an account? <a href="signup.html">Sign up</a>
+            </div>
 
         </div>
     </div>
