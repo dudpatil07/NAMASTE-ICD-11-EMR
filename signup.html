@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Sign Up - NAMASTE + ICD-11 + EMR</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .login-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: var(--background);
+        }
+        .login-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+            width: 100%;
+            max-width: 400px;
+            border: 1px solid var(--border);
+        }
+        .login-brand {
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        .login-header {
+            text-align: center;
+            margin-bottom: 25px;
+            color: var(--text);
+            font-size: 24px;
+        }
+        .login-btn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            background: var(--primary);
+            color: white;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .login-btn:hover {
+            background: var(--primary-dark);
+        }
+        .auth-link {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+        .auth-link a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .auth-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-card">
+            
+            <div class="brand login-brand">
+                <div class="brand-icon">+</div>
+                <div>
+                    <h1>NAMASTE + ICD-11 + EMR</h1>
+                </div>
+            </div>
+
+            <h2 class="login-header">Doctor Registration</h2>
+
+            <form action="index.html">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Dr. First Last" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="newDoctorId">Create Doctor ID</label>
+                    <input type="text" id="newDoctorId" placeholder="Choose an ID" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="newPassword">Password</label>
+                    <input type="password" id="newPassword" placeholder="Create password" required>
+                </div>
+
+                <button type="submit" class="login-btn">Sign Up</button>
+            </form>
+
+            <div class="auth-link">
+                Already have an account? <a href="index.html">Log in</a>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
